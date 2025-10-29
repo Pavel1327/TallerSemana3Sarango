@@ -1,0 +1,15 @@
+﻿using TallerSemana3Sarango.Views; // <-- asegúrate de tener este using
+
+namespace TallerSemana3Sarango;
+
+public partial class App : Application
+{
+    public App()
+    {
+        InitializeComponent();
+
+        // Arrancar envuelto en NavigationPage
+        MainPage = new NavigationPage(new Login());
+        // si tu clase se llama LoginPage, usa: new LoginPage()
+    }
+}
